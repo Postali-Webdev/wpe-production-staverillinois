@@ -1,0 +1,612 @@
+/**
+ * Block Element Styles
+ *
+ * @package Postali Child
+ * @author Postali LLC
+**/
+
+
+#page-banner {
+    .banner {
+        padding-top:120px;
+        padding-bottom:170px;
+        @media screen and (max-width: $screen-md) {
+            padding-top:80px;
+            padding-bottom:20px;
+        }
+        @media screen and (max-width: $screen-sm) {
+            padding-top:60px;
+            padding-bottom:20px;
+        }
+    }
+}
+
+.banner {
+    text-align:center;
+    .site-name {
+        display:inline-block;;
+        background:$dk-blue;
+        color:$lt-red;
+        text-transform:uppercase;
+        font-size:17px;
+        line-height: 28px;
+        font-weight:$bold;
+        padding:5px 15px;
+        margin:10px auto 20px auto;
+        text-align:center;
+        @media screen and (max-width: $screen-sm) {
+            font-size:15px;
+            line-height:24px;
+        }
+    }
+    h1 {
+       @include giant-text;
+        color:$white;
+        font-weight:$bold;
+        text-transform: none;
+    }
+    &_text {
+        display:block;
+        position:relative;
+        bottom:-150px;
+        margin:0 auto;
+        color:$white;
+        font-size:26px;
+        line-height:36px;
+        font-weight:$bold;
+        font-style:italic;
+        @media screen and (max-width: $screen-md) {
+            bottom:0;
+            padding-top:60px;
+        }
+        @media screen and (max-width: $screen-sm) {
+            font-size:20px;
+            line-height:32px;
+        }
+    }
+    &#testimonial-banner {
+        background:url('/wp-content/uploads/2019/04/testimonials-header-img.jpg');
+    }
+    &#blog-banner {
+        background:url('/wp-content/uploads/2019/04/legal-blog-header-img.jpg') no-repeat;
+    }
+    &#results-banner, &#error-banner {
+        background:url('/wp-content/uploads/2021/10/case-results-header-2021-img.jpg') no-repeat; 
+        @media screen and (max-width: $screen-xxs) {
+            background-size: cover;
+            min-height: 400px;
+        }
+    }
+}
+
+#case-results-block {
+    background:url('/wp-content/uploads/2019/04/homepage-case-results-background-img.jpg');
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center center;
+    padding-top:80px;
+    padding-bottom:80px;
+    @media screen and (max-width: $screen-sm) {
+        padding-top:60px;
+        padding-bottom:60px;
+    }
+    @media screen and (max-width: $screen-xs) {
+        padding-bottom:30px;
+    }
+    &_content {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        grid-gap:50px;
+        align-content:start;
+        @media screen and (max-width: $screen-md) {
+            grid-template-columns:1fr;
+        }
+    }
+
+    &_left {
+        margin-right:5%;
+        border-left:5px solid $lt-red;
+        padding-left:30px;
+
+        .case-result-amount {
+            display:block;
+            color:$white;
+            font-size:75px;
+            line-height:80px;
+            font-weight:$bold;
+            margin-bottom:15px;
+            @media screen and (max-width: $screen-md) {
+                font-size:60px;
+                line-height:72px;
+            }
+            @media screen and (max-width: $screen-xs) {
+                font-size:40px;
+                line-height:52px;
+            }
+            @media screen and (max-width: $screen-xxs) {
+                font-size:34px;
+                line-height:46px;
+            }
+            &:before {
+                content:('\e906');
+                font-family:$icomoon;
+                font-size:40px;
+                line-height:44px;
+                color:$lt-red;
+                display:block;
+                font-weight:400;
+                margin-bottom:20px;
+                margin-top:15px;
+            }
+        }
+
+        .case-result-text {
+            @include big-text;
+            display:block;
+            color:$white;
+            font-weight:$bold;
+            margin-bottom:20px;
+        }
+        .btn {
+            margin-bottom:15px;
+        }
+    }
+    &_right {
+        margin-right:15%;
+        div {
+            display:block;
+            margin-bottom:30px;
+            &:first-child {
+                border-bottom:1px solid $white;
+                padding-bottom:30px;
+            }
+        }
+        .case-result-amount, .case-result-text {
+            display:block;
+            color:$white;
+            font-size:30px;
+            line-height:38px;
+            font-weight:$bold;
+        }
+        a {
+            display:block;
+            color:$lt-red;
+            margin-top:30px;
+            &:hover {
+                text-decoration:underline;
+            }
+        }
+    }
+}
+
+// Attorneys Block
+#attorneys {
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr 1fr;
+    grid-gap:30px;
+
+    @media screen and (max-width: $screen-lg) {
+        grid-template-columns:1fr 1fr;
+        grid-row-gap:60px;
+    }
+    
+    @media screen and (max-width: $screen-xs) {
+        grid-template-columns:1fr;
+        grid-row-gap:40px;
+    }
+
+    .attorneys-single {
+        align-self:start;
+        justify-self:center;
+        text-align:center;
+
+        &_headshot {
+            display:block;
+            height:200px;
+            width:200px;
+            border-radius:50%;
+            margin:0 auto;
+            background-position: center center;
+            background-size: cover;
+        }
+
+        &_name {
+            padding-top:30px;
+            margin-bottom:10px;
+            font-size: 20px;
+        }
+        .btn {
+            padding-top:5px;
+            padding-bottom:5px;
+        }
+
+        .btn p {
+            margin-bottom:0;
+            color:$blk;
+        }
+    }
+}
+
+// Reviews Block
+#google-review-block {
+    background-color:$grey;
+    padding-top:140px;
+    padding-bottom:140px;
+    @media screen and (max-width: $screen-lg) {
+        padding-top:100px;
+        padding-bottom:100px;
+    }
+    @media screen and (max-width: $screen-sm) {
+        padding-top:60px;
+        padding-bottom:60px;
+    }
+}
+
+#google-block {
+    display:grid;
+    grid-template-columns:400px 1fr;
+    grid-gap:150px;
+
+    @media screen and (max-width: $screen-lg) {
+        grid-gap:50px;
+    }
+
+    @media screen and (max-width: $screen-md) {
+        grid-template-columns:1fr;
+    }
+
+    &_left {
+        align-self:start;
+        justify-self:stretch;
+        background-color:$white;
+        padding:40px;
+        text-align:center;
+        @media screen and (max-width: $screen-md) {
+            max-width:400px;
+            align-self:center;
+            margin:0 auto;
+        }
+    }
+    
+    &_logo {
+        display:block;
+        margin:0 auto;
+        margin-bottom:25px;
+        height:130px;
+        width:130px;
+        background:url('/wp-content/uploads/2019/04/google-review-count-graphic.png') no-repeat;
+        background-size:cover;
+    }
+
+    &_title {
+        display:block;
+        font-size:16px;
+        font-weight:$black;
+        text-transform: uppercase;
+        &:after {
+            content:('');
+            display:block;
+            height:4px;
+            background-color:$lt-red;
+            width:50px;
+            margin:35px auto 20px;
+        }
+    }
+
+    &_description {
+        font-size:16px;
+        line-height:24px;
+        max-width:240px;
+        margin:0 auto;
+    }
+
+    &_google-logo {
+        display:block;
+        background:url('/wp-content/uploads/2019/04/google-reviews-logo.png') no-repeat;
+        background-size:cover;
+        background-position:center center;
+        height:62px;
+        width:122px;
+        margin:0 auto;
+        margin-top:30px;
+    }
+
+    &_right {
+        align-self:start;
+        justify-self:start;
+    }
+
+    &_quote {
+        @include huge-text;
+        display:block;
+        margin-bottom:20px;
+        font-style:italic;
+        font-family:$noto;
+    }
+
+    &_sub-quote {
+        @include big-text;
+        font-style:italic;
+        font-family:$noto;
+        margin-bottom:20px;
+    }
+
+    &_author {
+        font-size:18px;
+        line-height:26px;
+        text-transform:uppercase;
+        font-weight:$bold;
+    }
+
+    &_bottom {
+        font-size:20px;
+        line-height:28px;
+        font-weight:$bold;
+        color:$lt-red;
+        margin-bottom:0;
+        @media screen and (max-width: $screen-sm) {
+            font-size:16px;
+            line-height:24px;
+        }
+    }
+}
+
+// Awards Block
+section#awards {
+    background-color:$grey;
+    padding-top:120px;
+    padding-bottom:120px;
+
+    @media screen and (max-width: $screen-md) {
+        padding-top:80px;
+        padding-bottom:80px;
+    }
+    @media screen and (max-width: $screen-sm) {
+        padding-top:40px;
+        padding-bottom:40px;
+    }
+
+    #awards-description {
+        text-align:center;
+        max-width:1090px;
+        margin:0 auto;
+        padding-bottom:60px;
+        @media screen and (max-width: $screen-md) {
+            padding-bottom:20px;
+        }
+        h3 {
+            @include huge-text;
+            font-family:$noto;
+            font-style:italic;
+            font-weight:400;
+            margin-bottom:30px;
+        }
+    }
+
+    .awards-container {
+        max-width:$screen-xl;
+        margin:0 auto;
+        padding-left:20px;
+        padding-right:20px;
+    }
+
+    #awards-repeater {
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr 1fr 1fr;
+        grid-gap:10px;
+
+        @media screen and (max-width: $screen-md) {
+            grid-template-columns:1fr 1fr;
+        }
+        @media screen and (max-width: $screen-xs) {
+            grid-template-columns:1fr;
+        }
+
+        .award-box {
+            background-color:$white;
+            border-bottom:5px solid $dk-blue;
+            padding:40px 20px;
+            text-align:center;
+            display:grid;
+            grid-template-columns:1fr;
+
+            img {
+                display: block;
+                margin:0 auto;
+                padding-bottom:20px;
+                align-self:start;
+            }
+
+            h5 {
+                font-size:20px;
+                line-height:24px;
+                font-weight:$bold;
+                &:after {
+                    content:('');
+                    display:block;
+                    height:4px;
+                    background-color:$lt-red;
+                    width:50px;
+                    margin:15px auto 25px;
+                }
+            }
+            
+            p {
+                font-size:16px;
+                line-height:22px;
+                align-self:start;
+                margin-bottom:10px;
+            }
+           
+        }
+    }
+
+    .more-about-attorney {
+        @include big-text;
+        color:$lt-red;
+        font-weight:$bold;
+        text-align:center;
+        padding-top:20px;
+        position:relative;
+        bottom:-100px;
+    }
+}
+
+// Google Slick Carousel Schema Slider
+.google-schema {
+
+    &_block {
+        display:block;
+        background-color:$white;
+        padding:40px 50px;
+        width:100%;
+        border-bottom:5px solid $dk-blue;
+
+        @media screen and (max-width:$screen-xs) {
+            padding:20px 30px;
+        }
+    }
+
+    &_count {
+        display:block;
+        margin:0 auto;
+        padding-bottom:10px;
+    }
+
+    &_date {
+        font-size:12px;
+        line-height:15px;
+        color:$dk-grey;
+        padding-bottom:10px;
+        padding-left:50px;
+        margin-bottom:0;
+    }
+
+    &_excerpt {
+        display:grid;
+        grid-template-columns:30px 1fr;
+        grid-column-gap:10px;
+        align-content:start;
+        padding-right:20px;
+        @media screen and (max-width: $screen-xs) {
+            padding-right:0;
+            grid-template-columns:1fr;
+        }
+        p {
+            font-size:24px;
+            line-height:28px;
+            font-family:$noto;
+            font-style:italic;
+            margin-left:10px;
+            @media screen and (max-width: $screen-xs) {
+                margin-left:0;
+                font-size:18px;
+                line-height:24px;
+            }
+        }
+        &:before {
+            content:('\e902');
+            display:block;
+            font-family:$icomoon;
+            font-size:30px;
+            color:$lt-red;
+            position:relative;
+            @media screen and (max-width: $screen-xs) {
+                display:none;
+            }
+        }
+    }
+
+    &_meta {
+        display:grid;
+        grid-template-columns:110px 1fr;
+        grid-column-gap:10px;
+        align-content:start;
+        justify-content:start;
+        margin-bottom:30px;
+        padding-left:50px;
+        @media screen and (max-width: $screen-xs) {
+            padding-left:0;
+        }
+    }
+
+    &_name {
+        color:$lt-red;
+        text-transform:uppercase;
+        font-size:18px;
+        line-height:20px;
+        margin-bottom:0;
+    }
+
+    &_review-rating {
+        span {
+            display: block;
+            text-indent:-9999px;
+        }
+    }
+
+    &_stars {
+        display:block;    
+    }
+
+    &_link {
+        font-size:15px;
+        font-weight:$bold;
+        text-decoration:underline;
+        padding-left:50px;
+        @media screen and (max-width: $screen-xs) {
+            padding-left:0;
+        }
+    }
+
+    &_average {
+        display:block;
+        text-align:left;
+        font-size:14px;
+        line-height:16px;
+        padding-top:20px;
+        padding-bottom:0px;
+        padding-left:50px;
+        @media screen and (max-width: $screen-xs) {
+            padding-left:0;
+        }
+    }
+}
+
+.slick-controls {
+    display:grid;
+    grid-template-columns:80px 80px;
+    grid-column-gap:10px;
+    margin-top:10px;
+    position:relative;
+
+    .slick-arrow {
+        position:relative;
+    }
+
+    .slick-prev, .slick-next {
+        display:block;
+        height:50px;
+        width:80px;
+        background-color:$dk-blue;
+        left:0;
+        right:0;
+        cursor:pointer;
+        &:hover {
+            background-color:$dk-blue;
+        }
+        &:before {
+            content:('\e904');
+            font-family:$icomoon;
+            text-align:center;
+            margin-top:10px;
+            display:block;
+            color:$white;
+            font-size:30px;
+        }
+    }
+
+    .slick-prev:before {
+        transform: rotate(180deg);
+    }
+}

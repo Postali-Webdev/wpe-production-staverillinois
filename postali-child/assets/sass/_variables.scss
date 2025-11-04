@@ -1,0 +1,65 @@
+/**
+ * Sass variables and functions.
+ *
+ * @package Postali Child
+ * @author Postali LLC
+ */
+
+// Breakpoints
+$screen-xxl: 1660px;
+$screen-xl: 1400px;
+$screen-lg: 1200px;
+$screen-md: 992px;
+$screen-sm: 768px;
+$screen-xs: 667px;
+$screen-xxs: 480px;
+$screen-xxxs: 360px;
+
+// Containers
+$container-max-width: $screen-xxl;
+$container-padding:30px;
+
+// Transitions
+$transition-speed:.3s;
+$transition-fast:.3s ease-in-ease-out;
+$transition-slow:.5s ease-in-ease-out;
+
+// Colors
+$blk: #000000;
+$white: #FFFFFF;
+$grey: #EBEBEB;
+$dk-grey:#2D2D39;
+$dk-blue: #1D1D29;
+$lt-blue: #2D7DD2;
+$lt-red: #ED544F;
+$dk-red: #D1423E;
+
+// Link Attributes
+$link-color: $lt-red;
+$link-hover-color: $grey;
+$link-transition-speed: .15s;
+$trans: 0.3s linear;
+
+// Typography
+//$FONTFAMILY: 'FONTFAMILY', sans-serif;
+$icomoon: 'Icomoon';
+$overpass:'Overpass', sans-serif;
+$noto: 'Noto Serif', serif;
+
+$body-font-family: $overpass;
+$body-text-color: $dk-blue;
+$body-line-height: 130%;
+
+// Font Weight
+$normal: 400;
+$bold: 700; 
+$black: 900;
+
+// Mobile Menu Variables
+$height-icon: 50px;
+$width-line: 50px;
+$height-line: 5px;
+$transition-time: 0.4s;
+$rotation: 45deg;
+$translateY: ($height-icon / 2);
+$translateX: 0;

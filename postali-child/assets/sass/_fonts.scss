@@ -1,0 +1,138 @@
+/**
+ * Web Font Styles, H Styles, Body Text Styles
+ *
+ * @package Postali Child
+ * @author Postali LLC
+**/
+
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Fonts */
+body, h1, h2, h3, h4, h5, h6, p, a, ul {
+    color: $body-text-color;
+    font-family:$overpass;
+} 
+p, a, ul, ol {
+
+}
+ul li, ol li {
+    margin: 0 0 10px 20px;
+    font-size: 22px;
+    line-height:28px;
+}
+dl, blockquote, img {
+
+}
+
+h1 {
+    text-transform: none;
+}
+
+a {
+    text-decoration:none;
+    transition:$trans;
+    &:hover {
+        color:$lt-red;
+        text-decoration:none;
+    }
+}
+
+.btn {
+    display:inline-block;
+    font-size:22px;
+    line-height:28px;
+    padding:15px 40px;
+    background-color:$lt-red;
+    text-decoration:none;
+    color:$blk;
+    transition:$trans;
+    font-family:$overpass;
+    @media screen and (max-width: $screen-sm) {
+        padding:10px 30px;
+        font-size:18px;
+        line-height:24px;
+    }
+    &:hover {
+        background-color:$dk-red;
+    }
+}
+
+.btn-black {
+    background-color:$dk-blue;
+    border:5px solid $dk-blue;
+    &:hover {
+        background-color:$dk-red;
+    }
+}
+
+.btn-blog {
+    padding-left:150px;
+    padding-right:150px;
+    text-transform: none;
+    @media screen and (max-width: $screen-md) {
+        padding-left:100px;
+        padding-right:100px;
+    }
+    @media screen and (max-width: $screen-xs) {
+        padding-left:60px;
+        padding-right:60px;
+    }
+}
+
+p {
+    font-size:22px;
+    line-height: 36px;
+    margin-bottom:30px;
+}
+
+.red-text {
+    color:$lt-red;
+}
+
+.blue-text {
+    color:$lt-blue;
+}
+
+.huge-text {
+   @include huge-text;
+}
+
+.big-text {
+    @include big-text;
+    a {
+        color:$lt-red;
+        &:hover {
+            text-decoration:underline;
+        }
+    }
+}
+
+.noto {
+    font-family:$noto;
+}
+
+.grey-box {
+    @include grey-box;
+}
+
+// .red-flyout-right {
+//     display:inline-block;
+//     margin-bottom:15px;
+//     &:after {
+//         content:('');
+//         height:1px;
+//         width:500px;
+//         background-color:$lt-red;
+//         position:absolute;
+//         display:inline-block;
+//         margin-top:9px;
+//         margin-left:15px;
+//     }
+// }
+
+.red-flyout-left {
+    @include flyout-left;
+}

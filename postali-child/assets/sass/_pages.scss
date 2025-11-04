@@ -1,0 +1,632 @@
+/**
+ * Page Template Styles
+ *
+ * @package Postali Child
+ * @author Postali LLC
+*/
+
+// About Page Template
+#about-top {
+    background-color:$grey;
+    padding-top:100px;
+    padding-bottom:100px;
+    @media screen and (max-width: $screen-lg) {
+        padding-top:80px;
+        padding-bottom:80px;
+    }
+    @media screen and (max-width: $screen-sm) {
+        padding-top:40px;
+        padding-bottom:40px;
+    }
+    #about-top_content {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        grid-gap:60px;
+        @media screen and (max-width: $screen-md) {
+            grid-template-columns:1fr;
+            grid-gap:30px;
+        }
+        &_left, &_right {
+            align-self:start;
+            justify-self:start;
+        }
+    }
+}
+
+section#our-attorneys {
+    background-color:$white;
+    text-align:center;
+    h2 {
+        @include huge-text;
+        text-align:center;
+        margin-bottom:40px;
+    }
+    p {
+        text-align:center
+    }
+    .red-text {
+        margin-top:40px;
+        margin-bottom:40px;
+    }
+}
+
+section#about-pa {
+    background-color:$white;
+    padding-top:120px;
+    padding-bottom:120px;
+    @media screen and (max-width: $screen-lg) {
+        padding-top:80px;
+        padding-bottom:80px;
+    }
+    #about-pa-content {
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        grid-gap:150px;
+        @media screen and (max-width: $screen-md) {
+            grid-template-columns:1fr;
+            grid-gap:50px;
+        }
+        &_left {
+            ul.menu {
+                list-style-type:none;
+                margin:0;
+                padding:0;
+                @media screen and (max-width: $screen-md) {
+                    max-width:600px;
+                    margin:0 auto;
+                }
+                li {
+                    margin:0;
+                    a {
+                        display:block;
+                        text-align:center;
+                        margin-bottom:10px;
+                        padding:20px;
+                        width:100%;
+                        background-color:$grey;
+                        transition:$trans;
+                        font-size:22px;
+                        line-height:28px;
+                        font-weight:$bold;
+                        &:hover {
+                            background-color:$lt-red;
+                            color:$white;
+                        }
+                    }
+
+                    .sub-menu {
+                        display:none;
+                        list-style-type:none;
+                        margin-left:0;
+                        padding-left:0;
+                    }
+                }
+            }
+        }
+
+        &_right {
+            align-self:start;
+            justify-self:start;
+            @media screen and (max-width: $screen-md) {
+                justify-self:center;
+            }
+            
+        }
+        
+    }
+
+
+    h3 {
+        @include big-text;
+        color:$lt-red;
+    }
+}
+
+section#apart {
+    background-color:$dk-blue;
+    padding-top:115px;
+    padding-bottom:115px;
+    @media screen and (max-width: $screen-lg) {
+        padding-top:80px;
+        padding-bottom:80px;
+    }
+    @media screen and (max-width: $screen-sm) {
+        padding-top:40px;
+        padding-bottom:40px;
+    }
+
+    #apart-title {
+        display:grid;
+        grid-template-columns:1fr 150px;
+        align-content:center;
+        grid-gap:20px;
+        border-bottom:2px solid #373745;
+        margin-bottom:80px;
+        padding-bottom:50px;
+        @media screen and (max-width: $screen-sm) {
+            grid-template-columns:1fr 75px;
+            margin-bottom:40px;
+            padding-bottom:30px;
+        }
+    }
+
+    h3 {
+        @include huge-text;
+        justify-self:start;
+        align-self:center;
+        color:$white;
+        font-weight:$bold;
+        width:100%;
+    }
+
+    img {
+        justify-self:end;
+        @media screen and (max-width: $screen-sm) {
+            max-width:75px;
+        }
+    }
+
+
+    #apart-repeater {
+        -moz-column-count: 2;
+             column-count: 2;
+        @media screen and (max-width: $screen-md) {
+            -moz-column-count: 1;
+                 column-count: 1;
+        }
+        .apart-step {
+            -moz-column-break-inside: avoid;
+                 break-inside: avoid-column;
+            padding-right:50px;
+            padding-bottom:60px;
+            @media screen and (max-width: $screen-md) {
+                padding-bottom:30px;
+            }
+            p {
+                color:$white;
+
+                &.red-text {
+                    color:$lt-red;
+                    margin-bottom:0;
+                    text-transform: uppercase;
+                    font-weight:$bold;
+                }
+            }
+        }
+    }
+}
+
+
+// Structural Stuff
+.two-columns {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-gap:50px;
+    @media screen and (max-width: $screen-md) {
+        grid-template-columns:1fr;
+    }
+    &_left, &_right {
+        align-self:start;
+        justify-self:start
+    }
+}
+
+// Contact Page Template
+section#contact {
+    background-color:$grey;
+}
+
+body.page-id-11 {
+    #contact_info {
+        #contact_address, .btn-black {
+            display:none !important;
+        }
+    }
+}
+
+#contact {
+
+    &_cta {
+        padding:20px 5% 100px 5%;
+        margin:0 auto;
+        text-align:center;
+        @media screen and (max-width: $screen-md) {
+            padding:20px 30px 40px 30px;
+        }
+        @media screen and (max-width: $screen-sm) {
+            padding-left:20px;
+            padding-right:20px;
+        }
+        h2 {
+            @include huge-text;
+        }
+    }
+    .two-columns {
+        &_left {
+            margin-right:5%;
+        }
+        &_right {
+            justify-self:end;
+            @media screen and (max-width: $screen-md) {
+                justify-self:center;
+            }
+        }
+    }
+
+    &_info {
+        p {
+            margin-bottom:0;
+            font-weight:$bold;
+        }
+
+        .red-text {
+            text-transform: uppercase;
+            font-weight:$bold;
+
+            @media screen and (max-width:$screen-xs) {
+                font-size: 17px;
+            }
+        }
+
+        a {
+            font-weight:$bold;
+
+            @media screen and (max-width:$screen-xs) {
+                font-size: 17px;
+            }
+        }
+    }
+
+    &_address {
+        margin-top:50px;
+    }
+
+    .btn {
+        padding:10px 50px;
+        font-size:16px;
+        line-height:22px;
+        font-weight:$black;
+        margin-top:40px;
+        margin-bottom:40px;
+    }
+
+    #more-locations {
+        display:block;
+        text-decoration:underline;
+        font-size:18px;
+        line-height:26px;
+        font-weight:$bold;
+        &:hover {
+            color:$lt-red;
+        }
+    }
+}
+
+#office-listings {
+    padding-top:100px;
+    padding-bottom:60px;
+    
+    .single-office-listing {
+        display:grid;
+        grid-template-columns:1fr 1fr 1fr;
+        grid-gap:40px;
+        border-top:1px solid $dk-blue;
+        padding:40px 0;
+        font-weight:$bold;
+        @media screen and (max-width: $screen-md) {
+            grid-template-columns:1fr 1fr;
+            grid-gap:30px;
+        }
+        @media screen and (max-width: $screen-sm) {
+            grid-template-columns:1fr;
+            grid-gap:30px;
+        }
+        &:last-child {
+            border-bottom:1px solid $dk-blue
+        }
+
+        p {
+            margin-bottom:0;
+        }
+
+        a {
+            font-weight:$bold;
+        }
+
+        &_title {
+            grid-column-start: 1;
+            grid-column-end:4;
+            @media screen and (max-width: $screen-md) {
+                grid-column-start: 1;
+                grid-column-end:3;
+            }
+            @media screen and (max-width: $screen-sm) {
+                grid-column-start: 1;
+                grid-column-end:2;
+            }
+        }
+        &_left {
+            h3 {
+                @include big-text;
+                font-weight:$bold;
+            }
+        }
+
+        &_center {
+            a {
+                display:block;
+                text-decoration:underline;
+                color:$lt-red;
+                margin-top:20px;
+                font-size:16px;
+                &:hover {
+                    color:$dk-red;
+                }
+            }
+        }
+
+        &_right {
+            align-self:start;
+            justify-self:end;
+            text-align:center;
+            @media screen and (max-width: $screen-md) {
+                justify-self:start;
+                padding-top:30px;
+            }
+            @media screen and (max-width: $screen-sm) {
+                padding-top:10px;
+            }
+            .btn {
+                margin-bottom:10px;
+                margin-top:0;
+            }
+
+            p {
+                font-size:16px;
+                line-height:24px;
+            }
+        }
+    }
+}
+
+// Category Page Template
+section#grey-top {
+    
+    &_content {
+        @include big-text;
+    }
+}
+
+#grey-top {
+    &_content {
+        @include big-text;
+    }
+}
+
+#parent-top {
+    background-color:$grey;
+    padding-top:0;
+
+    &_content {
+        display:grid;
+        grid-template-columns:1fr 570px;
+        align-content:start;
+        justify-content:stretch;
+        @media screen and (max-width: $screen-md) {
+            grid-template-columns:1fr;
+        }
+
+        ul {
+            margin-bottom:60px;
+        }
+    }
+
+    &_left {
+        padding-right:12%;
+        @media screen and (max-width: $screen-md) {
+            padding-right:0;
+        }
+
+        p {
+            a {
+                color:$lt-red;
+                text-decoration: underline;
+                &:hover {
+                    color:$dk-red;
+                    text-decoration: underline;
+                }
+            }
+        }
+        a.btn {
+            color: $white;
+            &:hover {
+                color: $white;
+            }
+        }
+
+        ul {
+            margin-bottom:60px;
+        }
+    }
+
+    &_right {
+        justify-self:stretch;
+        @media screen and (max-width: $screen-md) {
+            max-width:570px;
+            margin:0 auto;
+        }
+        @media screen and (max-width: $screen-xs) {
+            max-width:460px;
+        }
+        @media screen and (max-width: $screen-xxs) {
+            max-width:300px;
+        }
+
+        ul {
+            margin-bottom:60px;
+        }
+    }
+}
+
+#interior-page-navigation {
+    padding-top:0;
+    padding-bottom:0;
+    background-color:$grey;
+    text-align:center;
+   
+    h2 {
+        @include big-text;
+        padding-top:40px;
+        padding-bottom:40px;
+    }
+
+    &_links {
+        display:flex;
+        flex-wrap:wrap;
+        background-color:$dk-blue;
+        padding-top:1px;
+        padding-bottom:1px;
+        margin-left:1px;
+        @media screen and (max-width: $screen-sm) {
+            display:block;
+        }
+        a {
+            flex-grow:1;
+            display:block;
+            background-color:$white;
+            padding-top:40px;
+            padding-bottom:30px;
+            padding-left:10px;
+            padding-right:10px;
+            border:1px solid $dk-blue;
+            font-size:18px;
+            line-height:24px;
+            font-weight:$bold;
+            transition:$trans;
+            &:after {
+                content:('\e904');
+                font-family:$icomoon;
+                text-align:center;
+                margin-top:10px;
+                display:block;
+                color:$lt-red;
+                font-size:30px;
+                transition:$trans;
+                position: relative;
+                float:right;
+                padding-right:15px;
+                top:-10px;
+            }
+            &:hover {
+                background-color:$lt-red;
+                color:$white;
+                &:after {
+                    color:$white;
+                }
+            }
+        }
+    }
+}
+
+#parent-right {
+    background-color:$grey;
+    padding-top:100px;
+    
+    .sidebar {
+        h3 {
+            @include big-text;
+            margin-bottom:20px;
+        }
+        .wpcf7 {
+            min-width:100%;
+            margin-top:20px;
+        }
+        p {
+            margin-bottom:0;
+        }
+    }
+    .main-content {
+        p {
+            a {
+                color:$lt-red;
+                text-decoration: underline;
+                &:hover {
+                    color:$dk-red;
+                    text-decoration: underline;
+                }
+            }
+        }
+        a.btn {
+            color: $white;
+            &:hover {
+                color: $white;
+            }
+        }
+    }
+    
+}
+
+section#parent-additional-content {
+    padding-top:100px;
+    padding-bottom:0;
+
+    .parent-additional-content_white {
+        background-color:$white;
+        h2 {
+            @include grey-box;
+        }
+    }
+
+    .parent-additional-content_grey {
+        background-color:$grey;
+        h2 {
+            @include white-box;
+        }
+    }
+
+    h3 {
+        @include big-text;
+        @include grey-box;
+        color:$lt-red;
+    }
+
+    p {
+        a {
+            color:$lt-red;
+            text-decoration: underline;
+            &:hover {
+                color:$dk-red;
+                text-decoration: underline;
+            }
+        }
+    }
+    a.btn {
+        color: $white;
+        &:hover {
+            color: $white;
+        }
+    }
+}
+
+section#parent-middle {
+    p {
+        a {
+            color:$lt-red;
+            text-decoration: underline;
+            &:hover {
+                color:$dk-red;
+                text-decoration: underline;
+            }
+        }
+    }
+    a.btn {
+        color: $white;
+        &:hover {
+            color: $white;
+        }
+    }
+
+    ul {
+        margin-bottom:60px;
+    }
+}
