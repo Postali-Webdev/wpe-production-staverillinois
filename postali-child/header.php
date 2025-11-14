@@ -77,6 +77,7 @@ endif; ?>
 					</div>
 				</div>
 				<div id="header-top_menu">
+                    <nav role="navigation">
 					<?php if ( is_tree ( 127 ) ): ?> <!-- Springfield Location -->
 						<?php
 							$args = array(
@@ -94,6 +95,7 @@ endif; ?>
 							wp_nav_menu( $args );
 						?>
 					<?php endif ?>
+                    </nav>
 					<a href="<?php echo $nfl; ?>" class="zero-fees">$0.00 Consultation - Available 24/7</a>
 				</div>
 			</div>

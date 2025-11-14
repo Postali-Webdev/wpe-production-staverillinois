@@ -75,6 +75,7 @@ $sa = get_field('springfield_address', 'options');
 				<div id="footer-main_right">
 					<div id="footer-main_navigation">
 						<span class="footer-text_red">Navigation</span>
+                        <nav role="navigation">
 						<?php
 							$args = array(
 								'container'      => false,
@@ -82,9 +83,11 @@ $sa = get_field('springfield_address', 'options');
 							);
 							wp_nav_menu( $args );
 						?>
+                        </nav>
 					</div>
 					<div id="footer-main_offices">
 						<span class="footer-text_red">Offices</span>
+                        <nav role="navigation">
 						<?php
 							$args = array(
 								'container'      => false,
@@ -92,6 +95,7 @@ $sa = get_field('springfield_address', 'options');
 							);
 							wp_nav_menu( $args );
 						?>
+                        </nav>
 					</div>
 				</div>
 			</div>
